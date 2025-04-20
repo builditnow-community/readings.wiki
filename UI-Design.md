@@ -9,3 +9,9 @@ The following websites are based on the below youtube video:
 - [awwwards](https://www.awwwards.com/)
 - [refero designs](https://refero.design/) : Contains design to copy from, element wise and screen wise designs.
 - [stock sorted](https://stacksorted.com/buttons) : Similar to refero, but brings UI interactions.
+
+# AI tools 
+
+### [Relume.io](https://www.relume.io/)
+
+- To design websites. Gives you sitemap, wireframes and design pallete.
